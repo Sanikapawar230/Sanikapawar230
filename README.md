@@ -1,10 +1,10 @@
 ## Hi there 👋
 # Hi, I'm Sanika 👋
 
-I am a first-year Computer Science Engineering student with a strong interest in software development and engineering. I enjoy coding and love learning new technologies that help me solve real problems.
+I am a second-year Computer Science Engineering student with a strong interest in software development and engineering. I enjoy coding and love learning new technologies that help me solve real problems.
 
 ## About Me
-- First-year CSE student  
+- second-year CSE student  
 - Passionate about software development  
 - Interested in building useful and interactive applications  
 - Enjoy exploring new programming concepts and tools  
